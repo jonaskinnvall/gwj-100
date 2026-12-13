@@ -1,3 +1,27 @@
 [gd_scene format=3 uid="uid://d3yf57muubiqi"]
 
+[ext_resource type="PackedScene" uid="uid://col0nkbvjlbds" path="res://scenes/location.tscn" id="1_ig7tw"]
+
 [node name="Main" type="Node" unique_id=790888227]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=507286895]
+z_index = -1
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+color = Color(0.43353996, 0.53, 0.3233, 1)
+
+[node name="Location" parent="." unique_id=1807114616 instance=ExtResource("1_ig7tw")]
+position = Vector2(265, 232)
+
+[node name="Location2" parent="." unique_id=1112306241 instance=ExtResource("1_ig7tw")]
+position = Vector2(1565, 309)
+
+[node name="Location3" parent="." unique_id=559467709 instance=ExtResource("1_ig7tw")]
+position = Vector2(559, 485)
+
+[node name="Location4" parent="." unique_id=598260658 instance=ExtResource("1_ig7tw")]
+position = Vector2(372, 831)
+
+[node name="Location5" parent="." unique_id=1019422594 instance=ExtResource("1_ig7tw")]
+position = Vector2(1551, 837)
