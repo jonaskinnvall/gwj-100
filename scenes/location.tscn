@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ep3t42pue0ff" path="res://scripts/location.gd" id="1_j6npq"]
 [ext_resource type="Texture2D" uid="uid://8ck8cei65h1s" path="res://assets/art/house_placeholder.png" id="2_j6npq"]
+[ext_resource type="PackedScene" uid="uid://rxfw3bbj25mr" path="res://scenes/tooltip.tscn" id="3_nnb31"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_x8wvn"]
 
@@ -17,3 +18,6 @@ unique_name_in_owner = true
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=1151469318]
 scale = Vector2(10, 10)
 shape = SubResource("RectangleShape2D_x8wvn")
+
+[node name="Tooltip" parent="." unique_id=483926886 node_paths=PackedStringArray("owner_node") instance=ExtResource("3_nnb31")]
+owner_node = NodePath("../DetectionArea")
