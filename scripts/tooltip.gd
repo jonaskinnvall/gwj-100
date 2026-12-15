@@ -17,8 +17,8 @@ func _process(_delta: float) -> void:
 
 
 func _on_area_mouse_entered() -> void:
-	print("hover")
+	show()
 
 
 func _on_area_mouse_exited() -> void:
-	print("leave hover")
+	hide()

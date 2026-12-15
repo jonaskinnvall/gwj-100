@@ -19,5 +19,11 @@ unique_name_in_owner = true
 scale = Vector2(10, 10)
 shape = SubResource("RectangleShape2D_x8wvn")
 
-[node name="Tooltip" parent="." unique_id=483926886 node_paths=PackedStringArray("owner_node") instance=ExtResource("3_nnb31")]
-owner_node = NodePath("../DetectionArea")
+[node name="Tooltip" parent="." unique_id=483926886 node_paths=PackedStringArray("trigger_node") instance=ExtResource("3_nnb31")]
+visible = false
+offset_left = 100.0
+offset_top = -141.0
+offset_right = 373.0
+offset_bottom = 161.0
+trigger_node = NodePath("../DetectionArea")
+metadata/_edit_use_anchors_ = true

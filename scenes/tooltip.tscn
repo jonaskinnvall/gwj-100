@@ -2,16 +2,65 @@
 
 [ext_resource type="Script" uid="uid://cmb1ugqvo2sqr" path="res://scripts/tooltip.gd" id="1_7dicn"]
 
-[node name="Tooltip" type="Control" unique_id=483926886]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3fgd8"]
+bg_color = Color(0.39, 0.19889998, 0.19889998, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_7dicn"]
+thickness = 2
+
+[node name="Tooltip" type="MarginContainer" unique_id=817689570]
+offset_right = 273.0
+offset_bottom = 210.0
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
 script = ExtResource("1_7dicn")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1991655668]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=853577140]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_3fgd8")
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=709883073]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=1991655668]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="RichTextLabel" type="RichTextLabel" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1585858005]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 24
+theme_override_font_sizes/bold_font_size = 24
+theme_override_font_sizes/bold_italics_font_size = 24
+theme_override_font_sizes/italics_font_size = 24
+theme_override_font_sizes/mono_font_size = 24
+text = "Placeholder name"
+fit_content = true
+autowrap_mode = 0
+
+[node name="HSeparator" type="HSeparator" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=684802831]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_7dicn")
+
+[node name="TextEdit" type="RichTextLabel" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=163058383]
+layout_mode = 2
+size_flags_vertical = 19
+text = "Placeholder information about the current location
+- Who lives here
+- Who is currently here"
+fit_content = true
